@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topic 20: Household Energy Agentic AI | B.Tech CSBS (AY 2026-27)</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ECFDF5',
+              100: '#D1FAE5',
+              500: '#10B981',
+              600: '#059669',
+              900: '#064E3B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- React 18 & ReactDOM CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  
+  <!-- Babel Standalone for inline JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Chart.js for 24-hour load curve -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="bg-[#0B0F17] text-gray-100 antialiased selection:bg-emerald-500 selection:text-slate-950">
+  <div id="root">
+    <!-- Initial Loading State -->
+    <div class="min-h-screen flex items-center justify-center">
+      <div class="text-center space-y-4">
+        <div class="w-12 h-12 border-4 border-emerald-500 border-t-transparent rounded-full animate-spin mx-auto"></div>
+        <p class="text-sm font-mono text-gray-400">Loading Energy Multi-Agent Dashboard...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- React Application Entry Point -->
+  <script type="text/babel" src="/static/app.js"></script>
+</body>
+</html>
