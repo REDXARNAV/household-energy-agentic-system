@@ -1,4 +1,4 @@
-# Topic 20: Household Energy Consumption Predictor and Energy-Saving Action Recommender (Agentic AI PBL)
+# Topic 20: Household Energy Consumption Predictor and Energy-Saving Action Recommender (Agentic AI)
 
 > **Academic Context:** Bharati Vidyapeeth (Deemed to be University) College of Engineering, Pune  
 > **Department:** Department of Computer Science & Business Systems (CSBS)  
